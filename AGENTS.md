@@ -5,8 +5,8 @@ Ansible role that installs and configures the OpenSSH daemon on Debian, with opt
 ## Layout
 
 - `defaults/main.yml`: all role variables with defaults; document new ones in the README
-- `tasks/`: `main.yml`, `authorized_keys.yml` (central key management), `goss.yml` (optional goss tests)
-- `templates/`: `sshd_config.j2` and the goss test template
+- `tasks/`: `main.yml`, `authorized_keys.yml` (central key management)
+- `templates/`: `sshd_config.j2`
 - `meta/main.yml`: Galaxy metadata and supported platforms
 - `molecule/default/`: local integration test (Docker, Debian 13) with a `prepare.yml` and `converge.yml`
 - `requirements.yml`: collections needed by the role (`ansible.posix`)
